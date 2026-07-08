@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carreras Digitales</title>
+
+    <style>
+        .contenedor {
+            width: 1300px;
+            height: 788px;
+            border: 2px solid black;
+            margin: 0 auto;
+
+            display: grid;
+            grid-template-columns: 250px 1050px;
+            grid-template-rows: 110px 618px 60px;
+
+            grid-template-areas:
+                "header header"
+                "nav cards"
+                "footer footer";
+        }
+        .boxheader {
+            grid-area: header;
+            border: 1px solid black;
+            background-color: rgb(17, 147, 190);
+
+            display: flex;
+            justify-content:center;
+            flex-direction:column;
+            align-items:center;
+            font-size: 20px;
+            font-weight: bold;
+            padding:8px;
+            margin: 1px solid black;
+        }
+        .titulo{
+            justify-content:center;
+            align-items:center;
+            font-size: 20px;
+            font-weight: bold;
+            color: black;
+            font-family:arial,verdana,itelvatica; 
+        }
+        .subtitulo{
+            justify-content:center;
+            align-items:center;
+            font-size:14px;
+            padding-left:10px;
+            color:yellow;
+            margin: 1px solid black;
+        }
+        .boxnav {
+            grid-area: nav;
+            border: 1px solid black;
+            background-color: cyan;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 18px;
+            font-weight: bold;
+            padding:25%;
+        }
+        .boxnav ul {
+            list-style:none;
+            margin:0;
+            padding:0;
+        }
+        .boxnav li{
+            float:left;
+        }
+        .boxnav a{
+            display:block;
+            background-color: cyan;
+            text-decoration:none;
+            text-align:center;
+            margin:10px;
+            color:black;
+            width:200px;
+            height:60px;
+            line-height:30px;
+        }
+        .boxnav a:hover{
+            background-color:black;
+            color:white;
+        }
+        .cards{
+            grid-area: cards;
+            border: 1px solid black;
+            background-color: rgb(164, 214, 255);
+            font-family:arial,verdana,itelvatica;
+            display:flex;
+            justify-content:center;
+        }
+        .card{
+            width:25%;
+            margin: 20px;
+            border-radius:6px;
+            overflow:hidden;
+            background:#fff;
+            box-shadow:0px 1px 10px rgba(0,0,0,0.2);
+            cursor:default;
+            transition:all 400ms ease;
+        }
+        .card:hover{
+            box-shadow:5px 5px 20px rgba(0,0,0,0.4);
+            transform:translateY(-3%);
+        }
+        .card img{
+            width:100%;
+            height:110px;
+        }
+        .card .contenido{
+            padding:15px;
+            text-align: center;
+        }
+        .card .contenido p{
+            line-height:1.5;
+            color:#6a6a6a;
+        }
+        .card .contenido h3{
+            font-weight:400;
+            margin-bottom:15px;
+        }
+        .card .contenido a{
+            text-decoration:none;
+            display:inline-block;
+            padding:3px;
+            margin-top:10px;
+            color:#2fb4cc;
+            border:1px solid #2fb4cc;
+            border-radius:4px;
+            transition:all 400ms ease;
+        }
+        .card .contenido a:hover{
+            background:#2fb4cc;
+            color:#fff;
+        }
+        .boxfooter {
+            grid-area: footer;
+            border: 1px solid black;
+            background-color: lightgray;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 15px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="contenedor">
+        <div class="boxheader"><span class="titulo">Informática y Diseño Digital</span>
+            <span class="subtitulo"><br>"Conoce estas carreras para que puedas estudiar y conseguir tus sueños en el futuro"</span></p></div>
+        <div class="boxnav">
+            <ul>
+                <li><a href="#">Informática y Diseño Digital</a></li>
+                <li><a href="#">Enfermería</a></li>
+                <li><a href="#">Administración</a></li>
+                <li><a href="#">Reposteria</a></li>
+                <li><a href="#">Más Carreras</a></li>
+            </ul>
+        </div>
+        <div class="cards">
+            <div class="card">
+                <figure>
+                    <img src="imagenes/1.jpg" height="93%" width="93%">
+                </figure>
+                <div class="contenido">
+                    <h3>Programación</h3>
+                    <p>Consiste en diseñar, crear y mantener software utilizando lenguajes de código. Es el campo encargado de desarrollar desde aplicaciones móviles y sitios web hasta sistemas operativos e inteligencia artificial. Los programadores son los arquitectos del mundo digital, traduciendo ideas en instrucciones lógicas que las máquinas pueden ejecutar.</p>
+                    <a href="#">Leer más</a>
+                </div>
+            </div>
+            <div class="card">
+                <figure>
+                    <img src="imagenes/2.jpg" height="93%" width="93%">
+                </figure>
+                <div class="contenido">
+                    <h3>Diseño Gráfico</h3>
+                    <p>Es una disciplina que combina arte, comunicación y tecnología para transmitir mensajes específicos a través de elementos visuales. En ella se aprende a utilizar la tipografía, el color, la imagen y la composición para resolver problemas de comunicación visual..</p>
+                    <a href="#">Leer más</a>
+                </div>
+            </div>
+            <div class="card">
+                <figure>
+                    <img src="imagenes/3.jpeg" height="93%" width="93%">
+                </figure>
+                <div class="contenido">
+                    <h3>Ciberseguridad</h3>
+                    <p>forma profesionales encargados de proteger infraestructuras tecnológicas, redes, sistemas y datos contra accesos no autorizados y ataques maliciosos. Enseña a diseñar defensas, prevenir vulnerabilidades, realizar auditorías y responder ante incidentes cibernéticos.</p>
+                    <a href="#">Leer más</a>
+                </div>
+            </div>
+        </div>
+        <div class="boxfooter">Programación Web | Alumnos: Ek Suarez Emmanuel Gaspar y Tun Novelo Genesis Carolina | Universidad República de México</div>
+    </div>
+</body>
+</html>
